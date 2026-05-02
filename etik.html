@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grinberg Metot</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            
+             background: linear-gradient(140deg, 
+                #176332 -10%,
+                #1f4a23 50%,
+                #1d421e 100%
+            );
+            background-size: cover;
+            background-attachment: fixed;
+            background-color: #132d15; 
+           
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Ana container'ı 800px genişliğe kadar sınırlandırdık */
+        .container {
+            width: 100%;
+            max-width: 800px;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+
+        /* Logo alanı */
+        .logo {
+             width: 160px;
+            height: auto;
+            display: block;
+            margin: 40px auto;
+        }
+
+        /* İçerik alanı */
+        .content {
+            padding: 20px;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .content h1 {
+            text-align:center; 
+        }
+        
+       
+        .description{
+            margin: 25px 0 0 6px;
+            display: block;
+            border-left: white solid 1px;
+            padding-left: 13px;
+            font-style: italic; 
+        }
+        .content a {
+            text-decoration: underline; 
+            color: white;
+            font-style: italic;
+        }
+        
+        
+        
+        .content p {
+            text-align:left;
+            font-size:20px;
+        }
+        
+        .content p.ortala {
+            text-align:center;
+        }
+        
+        .content p.attention {
+            text-align:center;
+            font-size:14px;
+        }
+        
+        /* Footer alanı */
+        
+        .footer {
+            display: flex;
+            flex-direction: column;
+            padding: 50px 0 10px 0;
+            color: #1C3F1C;
+            background-color: white;
+            align-content: space-evenly;
+            align-items: center;
+            width: 100%;
+            }
+        
+        .footer-row {
+            display: flex;
+            margin: 5px 0;
+            text-align: center;
+            flex-basis: 50px;
+        }
+        
+        .footer-logo-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            flex-basis: 260px;
+        }
+        .linksRow {flex-basis: 0px;}
+        .feragatnameRow {flex-basis: 0px;}
+            .feragatnameFrame{max-width: 800px;font-size: 12PX;}
+        .copyrightRow {flex-basis: 0px;font-size: 12PX;}
+          
+        
+        
+            .footer-logo-row > .Logoitems {flex-basis: 240px;}
+            .LogolinkStyle {cursor:pointer;}
+            .footer-logo-row #grinbergOfficial {max-width: 370px;min-width: 310px;}
+                .footer-logo-row img {width: 85%;height: auto;}
+            .footer-logo-row #iagmp {max-width: 180px;display: flex;flex-flow: column nowrap;}
+            
+        
+        .footer-row a {
+            margin: 0 15px;
+            color: #1C3F1C;
+            text-decoration: none;
+            font-size: 16px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+        
+        .footer-highlight {
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        .logo_foot {
+                     width: 270px;
+                    height: auto;
+                    display: block;
+                }
+
+
+        footer a {
+            color: #1C3F1C;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: normal;
+            
+        }
+        footer span {
+            color: #1C3F1C;
+            margin: 0 10px;
+            font-weight: normal;
+        }
+        
+        .hideLink{text-decoration: none !important;}
+
+        /* Responsive ayarlar */
+        @media (max-width: 800px) {
+            .logo {
+                width: 120px;
+                height: 120px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .logo {
+                width: 100px;
+                height: 100px;
+            }
+
+            .content {
+                padding: 15px;
+            }
+
+            footer a {
+                margin: 0 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="Grinberg_Method_official_logo.png" alt="Grinberg Method Logo" class="logo">
+        
+        <div class="content">
+            <p class="attention">
+                    Bu web sitesi Grinberg Metot hakkında genel bilgi sağlar; resmi kaynak değildir. Bilgilendirme amacıyla <a href="http://www.ekinyasa.online" target="_blank">Grinberg Metot pratisyeni Ekin Yaşa</a> tarafından oluşturulmuştur. <br><br>Resmi websitesine erişmek için: <a href="http://www.grinbergmethod.com" target="_blank">www.grinbergmethod.com</a> adresini ziyaret edebilirsiniz. <br><br>Bu sayfada bulunan Grinberg Metot Yöntemini Uygulayan Pratisyenlerin Mesleki Ahlak İlkeleri ve Profesyonel Davranış Kuralları metnini ingilizce aslından okumak için <a href="http://www.grinbergmethod.com/code_of_ethics.asp" target="_blank">www.grinbergmethod.com/code_of_ethics.asp</a> adresini kullanabilirsiniz.
+            </p>
+            <br>
+            
+            <h1 style="text-transformation: uppercase">Grinberg Metot Yöntemini Uygulayan Pratisyenlerin<br>Mesleki Ahlak İlkeleri<br>ve Profesyonel Davranış Kuralları</h1>
+            
+            
+            <p id="anaText">
+                Giriş:<br>
+                Grinberg Metot'un Mesleki Etik ve Mesleki Davranış kuralları, Grinberg Metot disiplininin doğrudan bir sonucudur. Doğal olarak, diğer yöntem ve uygulamalarda manevi haklar ve yanlışlar olarak ortaya çıkan ve hizmet veren her profesyonel tarafından tutulması beklenen değerler içerir. Ancak Grinberg Metot’un mesleki kurallarında varolmalarının nedeni etiğin de ötesinde şu gerçeğe dayanır ki Grinberg Metot Pratisyenleri ancak aşağıda ayrıntılı olarak sunulan ahlak kurallarını benimserken ve uygularken uzmanlaşabilirler. Aksi taktirde Grinberg Metot Pratisyeni olarak, mesleklerinin üzerine temellendiği, temel kavram ve prensipleri çalışmalarına yansıtmakta başarısız olurlar.
+                <br><br>
+                Bu iddiayı netleştirmek için, Pratisyenler tarafından uyulması beklenen her bir madde, maddenin dayandığı temel prensibi vurgulayan yanı çizgili şekilde, kısa bir açıklama ile beraber sıralanmıştır. Çoğu madde birden çok ve birçok ilkeye uyar; daha ayrıntılı olan maddeler, belli başlı diğer maddelerle ilişkileri bakımından önem arzederler.
+                <br><br>
+                Arka planda şunu belirtmek gerekir ki Grinberg Metot'un politik veya dini bir temeli yoktur, dolayısıyla kişinin eğitimi, kültürel sınıfı veya yaşı her ne olursa olsun Grinberg Metot’un müşterisi olabilir. Bununla birlikte, bir Proses'in (yani Grinberg Metot Seanslar dizisinin) doğası gereği, kişi öğrenebilmeli ve kendi iradesiyle öğrenme isteğinde olmalıdır.
+                <br><br>
+                Pratisyenin Görevi: Grinberg Metot bir dikkat odaklama ve geliştirme eğitimi olup, pratisyenin kendisine odaklanması yerine etrafına dikkat vermesini gerektirir. Bir öğretme yöntemi olduğundan, pratisyenden yapı taşı niteliğindeki şu iki temel bakış açısını talep eder:
+                <br><br>
+                Bir pratisyen ancak şahsen tecrübe edebildiği bir öğrenme pratiğini ve kendi yaşamında gerçekleştirdiği sorumluluk alma deneyimini (ortaya koyabilir,) bir başkasına öğretebilir.<br>
+                Pratisyenle ilgili herşey müşterinin güven ve itimadını sağlamalıdır. Pratisyen, beden aracılığıyla öğretmeyi bir araç olarak kullanarak, müşterinin hayatında, aradığı etkiyi yaratmayı amaçlayan, farklı derinlik ve yoğunluk deneyimleri içeren bir Proses süresince müşteriye rehberlik eder. Müşterinin bu zorlu yolda Pratisyenle birlikte katılımcı olarak ilerleyebilmesi için güveni ve itimadı bir gereklidir. <br>
+                Pratisyenlik mesleğinde bu temel özellikleri elde edebilmek için, etik gereksinimi, aşağıda tanımlandığı gibi olmalıdır ve kaçınılmazdır.
+                <br><br>
+                <h2>Ayrıntılı olaraka Mesleki Ahlak İlkeleri</h2>
+                <b>Bölümler:</b><br>
+                <div style="line-height: 43px;">
+                    
+                    <a href="#process">1. Proses Hakkında</a><br>
+                    <a href="#meslek">2. Mesleki Çevre Hakkında</a><br>
+                    <a href="#pratisyen">3. Pratisyen Hakkında</a><br>
+                </div><br><br>
+                
+                <h2><a class="hideLink" name="process">1. Proses Hakkında</a></h2><br>
+                1.1 Pratisyen mesleki sınırlar dahilinde hareket etmeli ve hayati risk içeren bir duruma sahip olan ya da herhangi bir nedenle öğrenemeyecek olan müşterilerle çalışmamalıdır. 
+                
+                <br><i class="description">Grinberg Metot, insanları temel olarak  öğrenme yeteneğine sahip varlıklar olarak görür ve kişinin hedefleyip ulaşmaya gayret ettiği bireysel neticeyi ortaya çıkarabilmenin ise öğrenmeyi gerektirdiğini kabul eder.</i><br><br>
+                
+                1.2 Pratisyen, aralarında ya da kendisiyle yakın bir ilişki bulunan kişilerle çalışmaktan kaçınır. Eğer süreç içinde çalışılan kişiyle, kişisel ilgi ya da seans süreci dışında bir çıkar ilişkisi oluşursa pratisyen süreci durdurur ve müşteriyi sürecin devamı için bir meslektaşına yönlendirebilir.
+                </br><i class="description">Başarılı bir seans süreci, bağları koparmayı gerektirir. Proses insan hayatında mahrem ve derin meselelere temas edebileceği için, süreç içinde her ne kadar etkilenilmiş ya da nüfus edilmiş olunursa olsun, bağımsızlaşmak; Pratisyenin odak noktasını müşteride tutabilmesine, kontrol kaybı yaşamamasına ve mesleki sınırları aşan etkilenmeleri ortadan kaldırmaya olanak tanıyacaktır.</i><br><br>
+                
+                1.3 Pratisyen, müşterinin istediği sonuca ulaşacağı bir Prosesin ne kadar süreceğini garanti edemez, önceden belirlenen bir sonuç almayı vaat edemez ya da iyileştirme sözü veremez.<br>
+                <i class="description">Proses, vakaları tedavi etmek” üzere hiçbir tarif, tertip veya reçete barındırmayan bireysel bir süreçtir, bu nedenle bu sürecin sonuçları hakkında kesin saptamalar yapılamaz ve belirli bir zaman dilimi öngörülemez.</i><br><br>
+                
+                1.4 Pratisyen, Prosesi yalnızca hem pratisyen hem de müşteri için açıkça anlaşılır olduğu, müşterinin hayatına fayda sağladığı ve müşterinin belirlediği amaçlar doğrultusunda ilerlediği zaman başlatır ve bu bariz netliğin sürdüğü zaman zarfı boyunca devam ettirir. Pratisyen müşteriyle çalışmaya devam etmenin daha ileri beceriler veya yetenekler gerektirdiğini fark ederse, müşteriyi daha deneyimli bir meslektaşı ile çalışmaya teşvik eder. 
+                <br><i class="description">Pratisyen kimliğiyle sergilediğimiz davranışlar, insani kimliğimizin ifade biçimidir. Finansal kazanç sağlama ya da gururunu sürdürme arzusu, Pratisyen’in seçimlerinde ön plana çıktığında, bu durum mesleki ustalığında yetersizliğe sebep olacaktır.</i><br><br>
+                
+                1.5 Pratisyen müşterinin kimliğini ve Proses boyunca müşterinin şahsından ya da üçüncü şahıslardan edindiği tüm diğer kişisel bilgileri gizli tutar. Bu yükümlülüğünün hiçbir zaman sınırlaması yoktur ve Proses tamamlandıktan sonra da aynı şekilde korunacaktır. Pratisyen, müşteri dosyasında bulunan tanımlayıcı bilgileri ancak müşterinin onayı alındığında kullanabilir.
+                <br><i class="description">Bir bireyin hayatındaki temel sorunlar ancak pratisyenin gizliliğe olan taahhüdüne duyulan tam güven sağlandığında açığa çıkabilir ve ele alınabilir.</i><br><br>
+                
+                1.6 Bir müşterinin başkaları için yakın ya da süregelen bir tehdit oluşturduğuna dair bilgiler Pratisyenin dikkatini çektiğinde, Pratisyenin yerel yasalara göre hareket etme yükümlülüğü vardır.
+                <br><i class="description">Grinberg Metot sürecinin genel amacı insanların kişisel özgürlüklerinden -her ne şekilde yitirilmiş olursa olsun- daha fazlasını elde etme olanağı sağlamaktır. Koşullar her ne olursa olsun bir insanın bireysel özgürlüğü bir başkasınınkini elinden almak üzere inşa edilemez, kişi ya da Pratisyen tehdit altında olsalar dahi bu gerçek değişmez.</i><br><br>
+                
+                1.7 Pratisyen müşteriyi özgür bir birey olarak görür ve özgür iradesiyle meydana gelen her ifadesine saygı gösterir.
+                <br><i class="description">Grinberg Metot insanların potansiyel farklılıklarını algılar, belirli bir hayat tarzı ya da varoluş biçimi dayatmaz. Metodoloji, kişiye uygun bir Proses aktarmak üzere temellenmiştir.</i><br><br>
+                
+                1.8 Pratisyen, şeffaf ve net bir öğretme tavrına ve de amaçlara sahiptir. Müşteriyi herhangi bir şekilde istismar edemez; cinsel, duygusal, maddi olarak kullanamaz, ya da ideolojiler veya dini inançlarla etkilemek gibi sürece hizmet etmeyen faaliyetlere dahil edemez.
+                <br><i class="description">Pratisyenlerin, Prosese rehberlik etmek ve öğrenme sürecine bir örnek teşkil etmek amacıyla, kuvvetli fakat güçlerini başkaları üzerinde kötüye kullanmayan insanlar olmaları beklenir.</i><br><br>
+                
+                1.9 Pratisyen müşteri için net bir lisan kullandığıyla ilgili şüpheye yer bırakmaz ve kullandığı mesleki terimleri açıklar.
+                <br><i class="description">Pratisyen olmak, üstün bir konumda olmak anlamına gelmez. Sürecin başarısı, Pratisyen ile müşteri arasında kurulan ortaklığa bağlıdır.</i><br><br>
+                
+                1.10 Pratisyenin, fiziksel temas yoluyla gerçekleştirdiği öğretme eylemlerinde, uyguladığı güç ve yoğunluk müşteriye uygun olacak şekilde uyarlanmış olmalı ve Proses’in amacına hizmet etmelidir. Pratisyen müşterinin tepkisini dikkate almalı ve daima müşterinin onuruna saygı göstermeli ve samimiyetine güvenmelidir.
+                <br><i class="description">Güvenin, yalnızca müşterinin zekasıyla değil aynı zamanda tecrübesiyle tesis edilebileceği prensibi, başarılı bir süreç için esastır.</i><br><br>
+                
+                
+                 <h2><a class="hideLink" name="meslek">2. Mesleki Çevre Hakkında</a></h2><br>
+                2.1 Pratisyen bağımsız bir uzmandır ve bir önem ibraz etmese de Grinberg Metod'un yasal yapılanmasının hiçbir parçasının temsilcisi değildir. Takdim edildiğinde Pratisyenin mesleki eğitimine dair tam bir bilgi sağlanmalıdır.
+                <br><i class="description">Metodolojinin amacı insanlara, kim olduklarına yakından bakmayı ve bu halleriyle barışık ve esenlik içinde olmayı öğretmektir. Pratisyen, Grinberg Metot eğitimi kapsamındaki bilgi ve deneyim birikimini, açık ve güvenilir bir şekilde ortaya koyarak, bu amacın yerine getirilmesinde kişisel bir örnek teşkil eder.</i><br><br>
+                
+                2.2 Pratisyenin dahilinde çalıştığı hukuki yapılanma, mesleki bağımsızlığına eksiksiz olarak izin vermelidir.
+                <br><i class="description">Pratisyenin disiplinini sürdürebilmesi ve müşterisinin Prosesi için belirlediği hedefe en iyi şekilde hizmet edebilmesi için herhangi bir baskıya, etkiye veya üçüncü tarafların taleplerine uyum sağlama ihtiyacına maruz bırakılamaz.</i><br>
+                
+                2.3 Pratisyenin meslektaşlarıyla, farklı Grinberg Metot kuruluşlarıyla ve profesyonel ortamdaki diğer kişilerle olan ilişkileri kişisel sorumluluğuna dayalıdır.
+                <br><i class="description">Bağımsız bir birey olmak ve “iyi olmayı öğrenmek”, kişinin yaşama sorumluluğunu ele alması demektir. Başka bir deyişle, kişinin kendini geçmişte kalmış yada şu an yaşanan olay ve koşulların kurbanı olarak algılamaması demektir.</i><br><br>
+                
+                2.4 Pratisyenin genel tutumu çelişkisiz bir bütünlük içerisinde varolmalıdır; Temelsiz ifadeler yaymamalı, saygısız beyanlardan uzak durmalı, ön yargı ve söylentilerin içinde bulunmamalı ve bilhassa mesleki saygınlığına zarar verecek şekilde davranmamalıdır.
+                <br><i class="description">“Dikkat” kavramını bir öğreti olarak ele almak ve başarılı bir şekilde icra etmek, diğer hususların yanı sıra kişinin sürekli olarak dikkatini arttırmak - genişletmek yönünde hareket etmesini ve bu hedefini güçlü bir iradeyle dikkatinin merkezinde tutmasını gerektirir.</i><br><br>
+                
+                2.5 Pratisyen, Grinberg Metot ile çalışırken farklı kökenlerden teknikleri karıştırmadığından ve birleştirmediğinden emin olmalıdır.
+                <br><i class="description">Grinberg Metot bir strateji, yaklaşım, alınan sonuçlara göre uyarlama, teknik ve birçok başka yönüyle, bireysel öğrenme sürecine tam bir yaklaşım sağlayan bir disiplindir. Bu nedenle, pratisyenin başka kavramları sürece dahil etmesi, süreci başarıyla sürdürmesine engel olacağı gibi, prosesin amacını ve sonuçlarını bilinmeyen bir yöne kaydırabilir.</i><br><br>
+                
+                2.6 Pratisyen çalışma alanını ve kişisel imajını, Prosesi en iyi koşullarda yürütecek şekilde sürdürür.
+                <br><i class="description">Öğrenme disiplini, her tür deneyime ya da dışavuruma müsade edecek bir alana sahip olmayı gerektirir. Bunu elde etmek için Pratisyenenin karakteri veya kişisel zevkleri müşteriyi etkilememeli ya da sınırlandırmamalıdır.</i><br><br>
+                
+                
+                 <h2><a class="hideLink" name="pratisyen">3. Pratisyen Hakkında</a></h2><br>
+                3.1 Pratisyenler sağlıklarına iyi bakar ve genel olarak esenliklerine dikkat ederler.
+                <br><i class="description">Bir kişiye, Grinberg Metot’ta herhangi bir sürecin temel amacı olan “esenlik içinde olmayı" öğretmek; pratisyenin algısını, dikkatini, netliğini ve bedendeki nitelikleri ve gücü kullanma becerisini gerektirir.</i><br><br>
+                
+                3.2 Pratisyenin ortaya koyduğu niyet, irade ve disiplin, mesleki yaşamında ve özel durumlarda farklılık gösteremez.
+                <br><i class="description">Grinberg Metot, insanları bir bütün olarak; varoluşları, yaptıkları ve yaşadıkları her şeyin toplamı olarak görür. Bir yaşam yaklaşımı olduğundan, başarılı bir şekilde uygulanabilmesi için pratisyenin yaşamının her alanında davranışlarına yansıması ve ortaya çıkması gerekir.</i><br><br>
+                
+                3.3 Pratisyen bilgi, beceri ve yeteneğini daha iyi duruma getirmek için devamlı olarak öğrenmeli ve gelişmelidir.
+                <br><i class="description">Grinberg Metot insanları kendileri için mümkün olan en insani şeylere yaklaştırmayı hedefler. Sürekli olarak bunun kişisel bir örneği olmak isteyen bir Pratisyen için “bundan daha fazlasını öğreneceğim hiçbir şey kalmadı” diyebileceği bir eşik yoktur.</i><br><br>
+                
+                3.4 Pratisyen, öğrenmeye hazır bir öğrencinin tutumunu sürekli olarak benimsemeye ihtiyaç duyar.
+                <br><i class="description">Gelişim ve değişimle ilgili bir eğitim metodunda, kibir ve haklı olma saplantısı, öğrenmenin önünde engel teşkil edeceklerin en başında gelecektir.</i><br><br>
+                
+                3.5 Pratisyen, birlikte çalıştığı herhangi bir müşteriye karşı herhangi bir tereddütle yaklaşamaz.
+                <br><i class="description">Kişisel gelişim ve büyüme için kişinin kendi sınırlarını deneyimlemesi ve bu sınırların ötesine geçmesi gerekir. Bu, hem pratisyenin hem de müşterinin, sahip oldukları tüm olanakları her an kullanmalarını gerektirir.</i><br><br>
+                
+                3.6 Mesleki etik yapısı, sürekli olarak Pratisyenin davranış ve ilgi odağında olmalıdır.
+                <br><i class="description">Bir disiplin olarak “Dikkat” kavramını uygulayan bireyler olarak Pratisyenler, taraftar ya da fanatik olamazlar. Kendi hareketlerinden sorumlu olmak için kendi davranışlarının ardında yatan ilkelere dikkat etmeye, onları düşünmeye, seçmeye ve somutlaştırmaya ihtiyaç duyarlar.</i>
+            </p>
+        </div>
+    </div>
+        
+        <footer class="footer">
+            <div class="footer-logo-row">
+                <a class="LogolinkStyle" href="http://www.grinbergmethod.com" target="_blank">
+                    <div id="grinbergOfficial" class="Logoitems LogolinkStyle">
+                        
+                            <img src="grinberg_method_official_foot.png" alt="Grinberg Method" class="logo_foot LogolinkStyle">
+                        
+                    </div>
+                </a>
+                
+                <a class="LogolinkStyle" href="https://www.iagmp.com" target="_blank">
+                <div id="iagmp" class="Logoitems LogolinkStyle">
+                    
+                    <svg id="Ebene_2" class="LogolinkStyle" data-name="Ebene 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 185.76 68.37">
+                                  <defs>
+                                    <style>
+                                      .clss-1 {
+                                        fill: #0089cf;
+                                      }
+                                
+                                      .cls-2 {
+                                        fill: #31363c;
+                                      }
+                                    </style>
+                                  </defs>
+                                  <g id="logo">
+                                    <g>
+                                      <path class="cls-2" d="m6.97,43.43c1.03,0,2.84-1.29,3.44-1.89v1.98c-1.72,1.72-4.04,3.01-5.59,3.01-3.01,0-4.3-2.58-3.7-6.02l3.27-18.23c.34-2.06.17-3.61-.95-3.61-1.03,0-2.84,1.29-3.44,1.98v-2.06c1.63-1.72,3.96-2.92,5.59-2.92,3.01,0,4.3,2.49,3.7,5.93l-3.18,18.32c-.43,1.98-.26,3.53.86,3.53Z"></path>
+                                      <path class="cls-2" d="m25.89,46.87c-7.22,0-10.41-7.14-8.94-15.82,1.63-8.69,8.69-15.74,15.91-15.74,2.32,0,3.7.43,5.59,1.46h4.73l-4.04,23.13c-.34,1.98-.26,3.53.95,3.53.95,0,2.75-1.29,3.44-1.89v1.98c-1.72,1.72-4.13,3.01-5.68,3.01-2.41,0-3.61-1.55-3.78-3.96-2.15,2.49-5.5,4.3-8.17,4.3Zm11.87-26.66c-.95-.95-2.58-2.15-5.33-2.15-5.07,0-8.69,6.11-9.89,12.99-1.29,6.88,0,12.38,4.9,12.38,3.27,0,6.79-3.35,7.65-8l2.67-15.22Z"></path>
+                                      <path class="clss-1" d="m62.61,45.58c11.87.95,15.65,6.02,15.65,11.27,0,7.14-6.79,11.52-15.22,11.52-14.53,0-20.21-10.66-9.63-16.17l1.55.95c-7.14,8,1.29,11.87,8.08,11.87,5.33,0,10.66-2.58,10.66-6.62s-4.3-5.33-11.52-6.02c-7.05-.69-12.21-2.84-12.21-8,0-3.1,2.75-5.5,7.22-6.88-4.3-2.06-7.22-5.85-7.22-10.49,0-6.45,5.76-11.7,12.81-11.7,3.44,0,6.54,1.2,8.86,3.27,1.55-1.89,4.64-3.27,6.45-3.27,5.93,0,6.28,7.05,2.84,7.22-3.78.26-1.63-3.87-5.16-3.87-.69,0-1.72.43-2.67,1.38,1.55,1.89,2.49,4.39,2.49,6.97,0,6.36-5.59,10.92-11.18,11.7-3.78.43-9.63,1.29-9.63,3.61s4.99,3.01,7.83,3.27Zm.17-27.52c-4.21,0-6.28,3.87-6.28,8.94s2.06,8.86,6.28,8.86,6.19-3.87,6.19-8.86-1.98-8.94-6.19-8.94Z"></path>
+                                      <path class="clss-1" d="m119.97,33.54c0,9.12.6,10.06,5.42,10.06v1.81h-16.86v-1.81c4.73,0,5.42-.95,5.42-10.06v-4.99c0-5.59-1.72-9.2-6.19-9.2-3.01,0-8.86,3.27-8.86,8.6v5.59c0,8.94.6,10.06,5.33,10.06v1.81h-18.23v-1.81c5.68,0,6.79-1.46,6.79-10.06v-4.3c0-8.6-1.12-9.98-6.79-9.98v-1.81l11.44-2.15c.43.86,1.2,4.39,1.46,6.19,2.32-2.92,6.19-6.19,11.18-6.19,5.25,0,7.91,2.49,9.12,6.45,1.98-2.84,6.96-6.45,12.04-6.45,7.65,0,9.89,5.5,9.89,12.81v5.42c0,8.6,1.12,10.06,6.79,10.06v1.81h-18.23v-1.81c4.73,0,5.33-.95,5.33-10.06v-4.99c0-5.59-1.63-9.2-6.11-9.2-2.92,0-8.94,3.27-8.94,8.6v5.59Z"></path>
+                                      <path class="clss-1" d="m167.1,65.1v1.81h-19.69v-1.81c5.76,0,6.79-1.38,6.79-9.98v-25.89c0-8.6-1.03-9.98-6.79-9.98v-1.81l11.52-2.15c.43.86,1.03,3.87,1.29,5.25,2.49-3.01,5.93-5.25,10.66-5.25,8.17,0,14.88,7.05,14.88,15.74s-6.71,15.82-14.88,15.82c-4.3,0-8-1.98-10.58-5.16v13.42c0,8.6,1.12,9.98,6.79,9.98Zm1.98-46.35c-3.96,0-7.14,2.75-8.77,6.71v11.09c1.63,4.13,4.81,6.88,8.77,6.88,6.62,0,9.72-5.5,9.72-12.38s-3.1-12.3-9.72-12.3Z"></path>
+                                    </g>
+                                  </g>
+                                  <g id="punkt">
+                                    <path class="clss-1" d="m9.54,6.02c-1.63,0-2.75-1.29-2.49-3.01.34-1.63,1.98-3.01,3.61-3.01s2.75,1.38,2.49,3.01c-.26,1.72-1.89,3.01-3.61,3.01Z"></path>
+                                  </g>
+                                </svg>
+                                
+                    <div class="LogolinkStyle" style="opacity: 1; transform: translateZ(0px);">
+                        <h2 class="LogolinkStyle" style="hyphens: none;display: inline-block;font-weight: 500;color: #1C3F1C;background-color: transparent;font-size: 12px;text-align:left">
+                            INTERNATIONAL AND INDEPENDENT ASSOCIATION&nbsp; OF GRINBERG METHOD PROFESSIONALS
+                        </h2>
+                    </div>
+                </div>
+                </a>
+                
+            </div>
+            
+            <div class="footer-row linksRow">
+                <a href="index.html">Anasayfa</a>
+                <a href="etik.html">Mesleki Etik</a>
+                <a href="yasaluyari.html">Yasal Uyarı ve Feragatname</a>
+                <a href="gizlilik.html">Gizlilik Politikası</a>
+            </div>
+            
+            <div class="footer-row feragatnameRow">
+                <div class="feragatnameFrame">
+                    <p>Feragatname: Bu sitedeki içerikler, Grinberg Metot hakkında genel bilgi sağlamak amacıyla oluşturulmuştur ve resmi kaynak olarak kabul edilmemelidir. Grinberg Method® logosu ve adı marka sahibine aittir. Bu bilgiler, profesyonel tıbbi ya da psikolojik tavsiye, teşhis veya tedavi yerine geçmez. Web sitesinde yer alan içeriklerin kullanımından doğacak herhangi bir sorumluluk kabul edilmez.</p>
+                </div>
+            </div>
+            <div class="footer-row copyrightRow"> 
+                <p>Tüm hakları saklıdır © 2023.</p>
+            </div>
+        </footer>
+
+
+
+    
+</body>
+
+</html>

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grinberg Method</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            
+             background: linear-gradient(140deg, 
+                #176332 -10%,
+                #1f4a23 50%,
+                #1d421e 100%
+            );
+            background-size: cover;
+            background-attachment: fixed;
+            background-color: #132d15; 
+           
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Ana container'ı 800px genişliğe kadar sınırlandırdık */
+        .container {
+            width: 100%;
+            max-width: 800px;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+
+        /* Logo alanı */
+        .logo {
+             width: 160px;
+            height: auto;
+            display: block;
+            margin: 40px auto;
+        }
+
+        /* İçerik alanı */
+        .content {
+            padding: 20px;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .content h1 {
+            text-align:center; 
+        }
+        
+        .content h2 {
+            text-align:center; 
+        }
+        
+        .content a {
+            text-decoration: underline; 
+            color: white;
+            font-style: italic;
+        }
+        
+        .content p {
+            text-align:left;
+            font-size:20px;
+        }
+        
+        .content p.ortala {
+            text-align:center;
+        }
+        
+        .content p.attention {
+            text-align:center;
+            font-size:14px;
+        }
+        
+        /* Footer alanı */
+        
+        .footer {
+            display: flex;
+            flex-direction: column;
+            padding: 50px 0 10px 0;
+            color: #1C3F1C;
+            background-color: white;
+            align-content: space-evenly;
+            align-items: center;
+            width: 100%;
+            }
+        
+        .footer-row {
+            display: flex;
+            margin: 5px 0;
+            text-align: center;
+            flex-basis: 50px;
+        }
+        
+        .footer-logo-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            flex-basis: 260px;
+        }
+        .linksRow {flex-basis: 0px;}
+        .feragatnameRow {flex-basis: 0px;}
+            .feragatnameFrame{max-width: 800px;font-size: 12PX;}
+        .copyrightRow {flex-basis: 0px;font-size: 12PX;}
+          
+        
+        
+            .footer-logo-row > .Logoitems {flex-basis: 240px;}
+            .LogolinkStyle {cursor:pointer;}
+            .footer-logo-row #grinbergOfficial {max-width: 370px;min-width: 310px;}
+                .footer-logo-row img {width: 85%;height: auto;}
+            .footer-logo-row #iagmp {max-width: 180px;display: flex;flex-flow: column nowrap;}
+            
+        
+        .footer-row a {
+            margin: 0 15px;
+            color: #1C3F1C;
+            text-decoration: none;
+            font-size: 16px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+        
+        .footer-highlight {
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        .logo_foot {
+                     width: 270px;
+                    height: auto;
+                    display: block;
+                }
+
+
+        footer a {
+            color: #1C3F1C;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: normal;
+            
+        }
+        footer span {
+            color: #1C3F1C;
+            margin: 0 10px;
+            font-weight: normal;
+        }
+
+        /* Responsive ayarlar */
+        @media (max-width: 800px) {
+            .logo {
+                width: 120px;
+                height: 120px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .logo {
+                width: 100px;
+                height: 100px;
+            }
+
+            .content {
+                padding: 15px;
+            }
+
+            footer a {
+                margin: 0 5px;
+            }
+        }
+
+        @media screen and (max-width: 420px) {
+                .footer{padding: 10px 0 10px 0;}
+                .footer-logo-row {flex-basis: 171px;width: 100%;flex-wrap: wrap;}
+                .footer-logo-row #grinbergOfficial {max-width: 250px;min-width: 150px;}
+                .footer-logo-row #iagmp {max-width: 120px;}
+                .footer-row {text-align: left}
+                .copyrightRow {text-align: right;}
+                .linksRow {flex-basis: 85px;justify-content: space-around;flex-wrap: wrap;}
+                .feragatnameFrame {padding: 0 16px;}
+        }
+
+        /* iPhone 11, 12, 13, 14, 15, 15pro 1179×2556 pixels at 460ppi */
+        @media only screen 
+            and (width: 393px) 
+            and (height: 852px) 
+            and (-webkit-device-pixel-ratio: 3) {
+                .footer{padding: 10px 0 10px 0;}
+                .footer-logo-row {flex-basis: 171px;width: 100%;flex-wrap: wrap;}
+                .footer-logo-row #grinbergOfficial {max-width: 250px;min-width: 150px;}
+                .footer-logo-row #iagmp {max-width: 120px;}
+                .footer-row {text-align: left}
+                .copyrightRow {text-align: right;}
+                .linksRow {flex-basis: 85px;justify-content: space-around;flex-wrap: wrap;}
+                .feragatnameFrame {padding: 0 16px;}
+            }
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="Grinberg_Method_official_logo.png" alt="Grinberg Method Logo" class="logo">
+        
+        <div class="content">
+            <p class="attention">
+                This website provides general information about the Grinberg Method; it is not an official source. It was created for informational purposes by <a href="http://www.ekinyasa.online" target="_blank">Grinberg Method practitioner Ekin Yaşa</a>. <br><br>To access the official website: <a href="http://www.grinbergmethod.com" target="_blank">www.grinbergmethod.com</a>
+                <br><br>
+                <a href="index.html" class="language-switch">Bu sayfayı Türkçe oku</a>
+            </p>
+            <br>
+            
+            <h1>THE GAME CHANGING RESULTS OF BODY ATTENTION AND BODY WORK</h1>
+            <p class="ortala">When we start our one-on-one work, we embark on a journey that will make a difference in your life. On this journey, we will deepen your relationship with your body and explore the patterns you repeat unconsciously, as a physical, mental, and emotional whole.</p>
+            
+            <p>
+<b>Why are you here?</b><br>
+Perhaps you have been dealing with a long-standing pain or a condition in your body that bothers you. In this process, we will work together to clearly define this condition, learn the exact method to end it, and help your body regain its natural ability to heal itself.<br><br>
+
+Although your journey will include massage, movement, and exercises, it will not be purely physical. The physical conditions you experience are not independent of other aspects of your life — your emotional and mental states. For example, you may find yourself involuntarily getting angry in certain situations, or avoiding expressing something simple when dissatisfied. These difficulties in expression may be a result of patterns ingrained by your past experiences, upbringing, education, and cultural influences. These patterns might cause you to withdraw when you need to defend your rights, simply because you do not know another way. Similarly, struggling with anxiety in the face of uncertainty, withdrawing shyly due to old resentments, avoiding social settings, hiding yourself, being unable to prioritize your own needs over others’, chronic fatigue, self-neglect, sadness, jealousy, competitiveness, procrastination, issues of trust and distrust, anxiety and deep fear — all of these emotional patterns may have turned into automatic reactions that limit your body and your life. The Grinberg Method, through a process conducted in sessions, provides you with the opportunity to learn how to recognize and bring an end to these patterns.<br><br>
+
+<b>What will we do on this journey?</b><br>
+In this work, we will progress based on the goals we define together — the ones you need and that we clarify and establish with precision. Regardless of your goal, we will first strengthen your connection with your body. We will practice techniques to deepen your breathing, relax, remain calm and at ease with yourself, and become more aware of your real needs. For example, when faced with a difficult situation, you will learn how to breathe more freely, enabling you to handle fear or anxiety more calmly. Or, if your need is in the opposite direction, we will focus on boosting your energy, joy, and ability to express yourself freely.<br><br>
+
+Through repeated practice of letting go of unnecessary effort and tension in your body, you will learn how to naturally and effortlessly maintain a relaxed state. You will be able to use your energy more effectively and improve your sleep quality and digestion. You will also discover how to activate energy resources in your body that you were previously unaware of or wasting.<br><br>
+
+Once we bring your attention to its highest level in each moment, we will magnify, slow down, and break down your experiences into understandable parts through this bodywork. This process will not only provide you with physical relaxation but will also bring mental clarity and emotional balance. By allowing your emotions to exist healthily in your body, you will learn to free your perception of life. In doing so, you will gain the tools to achieve your goals while experiencing a more meaningful state of being.<br><br>
+
+<b>What is your contribution to the success of this journey?</b><br>
+This process relies on our collaboration. Achieving successful and effective results depends directly on attending your sessions regularly, scheduling them in a way that allows you to participate with full attention, increasing your focus and willingness with each session, and improving the quality of your feedback and engagement.<br><br>
+
+Integrating what you learn into your daily life will help create lasting results. For example, you can apply the breathing techniques you learn in stressful workdays or practice noticing your automatic reactions — such as those triggered during a disagreement — in the way you will learn during your sessions. With these new methods, you will practice paying attention to parts of yourself you were unaware of, recognizing them, and letting them go. With these new exercises, you will progress more quickly and effectively in your sessions and will be able to implement the freer, new way of experiencing life whenever you need it — helping you reach your desired outcomes swiftly and decisively.<br><br>
+
+<b>How long will this journey take?</b><br>
+Every journey is unique, so there is no precise way to predict its duration in advance. However, within the first eight sessions, you will begin to notice a significant change — a clear shift in your life and body in the direction you aim for. The length of your journey depends on how long the condition has been present, how deeply the patterns we will work on are embedded in your body, and how engaged you are in the process. If we do not see the desired change within a certain period, we will review our roadmap together.
+</p>
+
+<h1>Other Important Points to Know About the Grinberg Method</h1>
+<h2><i>- legal disclaimer -</i></h2>
+
+<p>
+The Grinberg Method is an approach based on expanding and focusing body attention (by increasing your ability to pay attention through your body, and enhancing your capacity to focus). This method does not claim to be a professional method categorized under treatment, healing, alternative medicine, massage therapy, or helping professions. It is not suitable for individuals with life-threatening conditions or serious illnesses requiring medical or psychiatric intervention. Additionally, it should not be used as an alternative to any necessary medical treatment. The method does not have an ideological or mystical foundation, nor does it promote a particular lifestyle or provide recommendations about your personal life.<br><br>
+
+Any medications taken before or during a session should be used in accordance with your doctor's instructions, and any changes to medications or treatments should only be made in consultation with your doctor.<br><br>
+
+Foot examination and touch (Foot Analysis) is used as a tool to examine, define, evaluate, and customize the purpose of the process specifically for you. This process does not constitute a medical or psychological diagnosis and does not replace such diagnoses. Before starting a process with the Grinberg Method, if you have an undefined condition, it is required that you obtain a medical diagnosis.<br><br>
+
+To start your process, there is a form containing a few questions about the situations mentioned above. These questions will provide the practitioner with general information regarding your health and well-being. Once you complete the form, your information will be stored confidentially in your client file.<br><br>
+
+It is important that you keep this information sheet in printed or digital form for future reference. Additionally, to obtain a more detailed and precise framework, you can read the <a href="http://www.grinbergmethod.com/code_of_ethics.asp" target="_blank">grinbergmethod.com/code_of_ethics</a>. This will help you better understand what to expect from your process.
+</p>
+
+        </div>
+    </div>
+        
+        <footer class="footer">
+    <div class="footer-logo-row">
+        <a class="LogolinkStyle" href="http://www.grinbergmethod.com" target="_blank">
+            <div id="grinbergOfficial" class="Logoitems LogolinkStyle">
+                <img src="grinberg_method_official_foot.png" alt="Grinberg Method" class="logo_foot LogolinkStyle">
+            </div>
+        </a>
+        
+        <a class="LogolinkStyle" href="https://www.iagmp.com" target="_blank">
+            <div id="iagmp" class="Logoitems LogolinkStyle">
+                    
+                    <svg id="Ebene_2" class="LogolinkStyle" data-name="Ebene 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 185.76 68.37">
+                                  <defs>
+                                    <style>
+                                      .clss-1 {
+                                        fill: #0089cf;
+                                      }
+                                
+                                      .cls-2 {
+                                        fill: #31363c;
+                                      }
+                                    </style>
+                                  </defs>
+                                  <g id="logo">
+                                    <g>
+                                      <path class="cls-2" d="m6.97,43.43c1.03,0,2.84-1.29,3.44-1.89v1.98c-1.72,1.72-4.04,3.01-5.59,3.01-3.01,0-4.3-2.58-3.7-6.02l3.27-18.23c.34-2.06.17-3.61-.95-3.61-1.03,0-2.84,1.29-3.44,1.98v-2.06c1.63-1.72,3.96-2.92,5.59-2.92,3.01,0,4.3,2.49,3.7,5.93l-3.18,18.32c-.43,1.98-.26,3.53.86,3.53Z"></path>
+                                      <path class="cls-2" d="m25.89,46.87c-7.22,0-10.41-7.14-8.94-15.82,1.63-8.69,8.69-15.74,15.91-15.74,2.32,0,3.7.43,5.59,1.46h4.73l-4.04,23.13c-.34,1.98-.26,3.53.95,3.53.95,0,2.75-1.29,3.44-1.89v1.98c-1.72,1.72-4.13,3.01-5.68,3.01-2.41,0-3.61-1.55-3.78-3.96-2.15,2.49-5.5,4.3-8.17,4.3Zm11.87-26.66c-.95-.95-2.58-2.15-5.33-2.15-5.07,0-8.69,6.11-9.89,12.99-1.29,6.88,0,12.38,4.9,12.38,3.27,0,6.79-3.35,7.65-8l2.67-15.22Z"></path>
+                                      <path class="clss-1" d="m62.61,45.58c11.87.95,15.65,6.02,15.65,11.27,0,7.14-6.79,11.52-15.22,11.52-14.53,0-20.21-10.66-9.63-16.17l1.55.95c-7.14,8,1.29,11.87,8.08,11.87,5.33,0,10.66-2.58,10.66-6.62s-4.3-5.33-11.52-6.02c-7.05-.69-12.21-2.84-12.21-8,0-3.1,2.75-5.5,7.22-6.88-4.3-2.06-7.22-5.85-7.22-10.49,0-6.45,5.76-11.7,12.81-11.7,3.44,0,6.54,1.2,8.86,3.27,1.55-1.89,4.64-3.27,6.45-3.27,5.93,0,6.28,7.05,2.84,7.22-3.78.26-1.63-3.87-5.16-3.87-.69,0-1.72.43-2.67,1.38,1.55,1.89,2.49,4.39,2.49,6.97,0,6.36-5.59,10.92-11.18,11.7-3.78.43-9.63,1.29-9.63,3.61s4.99,3.01,7.83,3.27Zm.17-27.52c-4.21,0-6.28,3.87-6.28,8.94s2.06,8.86,6.28,8.86,6.19-3.87,6.19-8.86-1.98-8.94-6.19-8.94Z"></path>
+                                      <path class="clss-1" d="m119.97,33.54c0,9.12.6,10.06,5.42,10.06v1.81h-16.86v-1.81c4.73,0,5.42-.95,5.42-10.06v-4.99c0-5.59-1.72-9.2-6.19-9.2-3.01,0-8.86,3.27-8.86,8.6v5.59c0,8.94.6,10.06,5.33,10.06v1.81h-18.23v-1.81c5.68,0,6.79-1.46,6.79-10.06v-4.3c0-8.6-1.12-9.98-6.79-9.98v-1.81l11.44-2.15c.43.86,1.2,4.39,1.46,6.19,2.32-2.92,6.19-6.19,11.18-6.19,5.25,0,7.91,2.49,9.12,6.45,1.98-2.84,6.96-6.45,12.04-6.45,7.65,0,9.89,5.5,9.89,12.81v5.42c0,8.6,1.12,10.06,6.79,10.06v1.81h-18.23v-1.81c4.73,0,5.33-.95,5.33-10.06v-4.99c0-5.59-1.63-9.2-6.11-9.2-2.92,0-8.94,3.27-8.94,8.6v5.59Z"></path>
+                                      <path class="clss-1" d="m167.1,65.1v1.81h-19.69v-1.81c5.76,0,6.79-1.38,6.79-9.98v-25.89c0-8.6-1.03-9.98-6.79-9.98v-1.81l11.52-2.15c.43.86,1.03,3.87,1.29,5.25,2.49-3.01,5.93-5.25,10.66-5.25,8.17,0,14.88,7.05,14.88,15.74s-6.71,15.82-14.88,15.82c-4.3,0-8-1.98-10.58-5.16v13.42c0,8.6,1.12,9.98,6.79,9.98Zm1.98-46.35c-3.96,0-7.14,2.75-8.77,6.71v11.09c1.63,4.13,4.81,6.88,8.77,6.88,6.62,0,9.72-5.5,9.72-12.38s-3.1-12.3-9.72-12.3Z"></path>
+                                    </g>
+                                  </g>
+                                  <g id="punkt">
+                                    <path class="clss-1" d="m9.54,6.02c-1.63,0-2.75-1.29-2.49-3.01.34-1.63,1.98-3.01,3.61-3.01s2.75,1.38,2.49,3.01c-.26,1.72-1.89,3.01-3.61,3.01Z"></path>
+                                  </g>
+                                </svg>
+                                
+                    <div class="LogolinkStyle" style="opacity: 1; transform: translateZ(0px);">
+                        <h2 class="LogolinkStyle" style="hyphens: none;display: inline-block;font-weight: 500;color: #1C3F1C;background-color: transparent;font-size: 12px;text-align:left">
+                            INTERNATIONAL AND INDEPENDENT ASSOCIATION&nbsp; OF GRINBERG METHOD PROFESSIONALS
+                        </h2>
+                </div>
+            </div>
+        </a>
+    </div>
+    
+    <div class="footer-row linksRow">
+        <a href="index-en.html">Home</a>
+        <a href="etik.html">Code of Ethics</a>
+        <a href="yasaluyari.html">Legal Disclaimer</a>
+        <a href="gizlilik.html">Privacy Policy</a>
+    </div>
+    
+    <div class="footer-row feragatnameRow">
+        <div class="feragatnameFrame">
+            <p>Disclaimer: The content on this site has been created to provide general information about the Grinberg Method and should not be considered an official source. The Grinberg Method® logo and name are trademarks of their owner. This information does not constitute professional medical or psychological advice, diagnosis, or treatment. No liability is accepted for any use of the content provided on this website.</p>
+        </div>
+    </div>
+    
+    <div class="footer-row copyrightRow"> 
+        <p>All rights reserved © 2023.</p>
+    </div>
+</footer>
+
+
+
+    
+</body>
+
+</html>
